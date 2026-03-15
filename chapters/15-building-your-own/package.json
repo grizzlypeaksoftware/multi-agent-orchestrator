@@ -1,0 +1,17 @@
+{
+  "name": "chapter-15-building-your-own",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "custom": "node custom-agents.js",
+    "api": "node api-integration.js",
+    "auth": "node auth-multi-tenant.js",
+    "cache": "node caching.js",
+    "demo": "node demo-full-system.js"
+  },
+  "dependencies": {
+    "openai": "^4.78.0",
+    "dotenv": "^16.4.0",
+    "express": "^4.21.0"
+  }
+}

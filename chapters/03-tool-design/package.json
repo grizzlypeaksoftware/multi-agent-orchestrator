@@ -1,0 +1,16 @@
+{
+  "name": "chapter-03-tool-design",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "schemas": "node tool-schema-examples.js",
+    "registry": "node tool-registry.js",
+    "categories": "node tool-categories.js",
+    "agent": "node agent-with-tools.js",
+    "test": "node test-tools.js"
+  },
+  "dependencies": {
+    "openai": "^4.78.0",
+    "dotenv": "^16.4.0"
+  }
+}

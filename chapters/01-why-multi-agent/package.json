@@ -1,0 +1,13 @@
+{
+  "name": "chapter-01-why-multi-agent",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "single": "node single-agent-ceiling.js",
+    "multi": "node multi-agent-preview.js"
+  },
+  "dependencies": {
+    "openai": "^4.78.0",
+    "dotenv": "^16.4.0"
+  }
+}

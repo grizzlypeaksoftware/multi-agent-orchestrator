@@ -1,0 +1,12 @@
+{
+  "name": "chapter-05-specialized-agents",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "demo": "node demo.js"
+  },
+  "dependencies": {
+    "openai": "^4.78.0",
+    "dotenv": "^16.4.0"
+  }
+}

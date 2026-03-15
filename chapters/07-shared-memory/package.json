@@ -1,0 +1,15 @@
+{
+  "name": "chapter-07-shared-memory",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "memory": "node demo-with-memory.js",
+    "summarizer": "node summarizer.js",
+    "context": "node context-window.js",
+    "profiles": "node user-profiles.js"
+  },
+  "dependencies": {
+    "openai": "^4.78.0",
+    "dotenv": "^16.4.0"
+  }
+}

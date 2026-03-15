@@ -1,0 +1,17 @@
+{
+  "name": "chapter-08-error-handling",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "retry": "node retry-strategies.js",
+    "circuit": "node circuit-breaker.js",
+    "degrade": "node graceful-degradation.js",
+    "cost": "node cost-controls.js",
+    "rate": "node rate-limiter.js",
+    "demo": "node demo-resilient.js"
+  },
+  "dependencies": {
+    "openai": "^4.78.0",
+    "dotenv": "^16.4.0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "chapter-13-advanced-routing",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "semantic": "node semantic-routing.js",
+    "learned": "node learned-routing.js",
+    "hierarchical": "node hierarchical-routing.js",
+    "dynamic": "node dynamic-registration.js",
+    "ab": "node ab-testing.js",
+    "demo": "node demo-advanced-routing.js"
+  },
+  "dependencies": {
+    "openai": "^4.78.0",
+    "dotenv": "^16.4.0"
+  }
+}

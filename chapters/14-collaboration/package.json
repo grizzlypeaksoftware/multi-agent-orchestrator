@@ -1,0 +1,17 @@
+{
+  "name": "chapter-14-collaboration",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "chain": "node chain-of-thought.js",
+    "critic": "node critic-pattern.js",
+    "consensus": "node consensus.js",
+    "human": "node human-in-the-loop.js",
+    "fanout": "node fan-out-fan-in.js",
+    "demo": "node demo-collaboration.js"
+  },
+  "dependencies": {
+    "openai": "^4.78.0",
+    "dotenv": "^16.4.0"
+  }
+}

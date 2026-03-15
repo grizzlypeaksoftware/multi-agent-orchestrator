@@ -1,0 +1,17 @@
+{
+  "name": "chapter-11-testing",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "unit": "node test-agents.js",
+    "integration": "node test-router.js",
+    "e2e": "node test-e2e.js",
+    "eval": "node evaluation.js",
+    "load": "node load-test.js"
+  },
+  "dependencies": {
+    "openai": "^4.78.0",
+    "dotenv": "^16.4.0"
+  }
+}

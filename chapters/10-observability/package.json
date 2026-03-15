@@ -1,0 +1,17 @@
+{
+  "name": "chapter-10-observability",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "trace": "node request-tracing.js",
+    "log": "node structured-logging.js",
+    "cost": "node cost-attribution.js",
+    "latency": "node latency-tracking.js",
+    "replay": "node request-replay.js",
+    "demo": "node demo-observability.js"
+  },
+  "dependencies": {
+    "openai": "^4.78.0",
+    "dotenv": "^16.4.0"
+  }
+}

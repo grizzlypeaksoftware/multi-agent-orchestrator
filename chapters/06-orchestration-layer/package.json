@@ -1,0 +1,14 @@
+{
+  "name": "chapter-06-orchestration-layer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "demo": "node demo-repl.js",
+    "sequential": "node sequential-execution.js",
+    "parallel": "node parallel-execution.js"
+  },
+  "dependencies": {
+    "openai": "^4.78.0",
+    "dotenv": "^16.4.0"
+  }
+}
